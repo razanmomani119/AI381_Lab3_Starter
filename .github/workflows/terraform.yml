@@ -48,9 +48,10 @@ jobs:
       - name: Terraform format
         run: terraform fmt -check -recursive
 
-      - name: Terraform init
+            - name: Terraform init
         run: |
           terraform init \
+            -backend-config="use_oidc=true" \
             -backend-config="resource_group_name=${{ vars.TFSTATE_RG }}" \
             -backend-config="storage_account_name=${{ vars.TFSTATE_ACCOUNT }}" \
             -backend-config="container_name=tfstate" \
