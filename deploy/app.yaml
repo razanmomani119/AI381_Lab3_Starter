@@ -20,7 +20,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: churn-api
-          image: churn-api:lab5
+          image: ghcr.io/razanmomani119/ai381_lab3_starter:cb46e77
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
