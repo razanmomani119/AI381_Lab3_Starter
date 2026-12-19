@@ -52,11 +52,11 @@ Two nodes: 75.92 x 2 = $151.84
 
 ## 6. Budget Considerations
 
-The Terraform configuration defines a monthly budget alert of $10.
+The Terraform variables (`infra/variables.tf`) define a default `budget_amount` of $10/month (`azurerm_consumption_budget_resource_group` is currently an optional commented-out block in `infra/main.tf`).
 
-This budget is a notification threshold, not a spending limit.
+When configured, a budget is a notification threshold, not a spending cap or hard limit.
 
-The estimated two-node AKS compute cost alone exceeds this budget.
+The illustrative two-node AKS compute estimate ($151.84/month) alone exceeds $10/month.
 
 ## 7. Important Notes
 
